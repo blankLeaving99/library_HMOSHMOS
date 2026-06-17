@@ -1,0 +1,20 @@
+{
+  "src": [
+    "pages/Index",
+    "pages/BookList",
+    "pages/BookDetail",
+    "pages/MyBorrow",
+    "pages/BookRecommend",
+    "pages/Profile",
+    "pages/Favorites",
+    "pages/Register",
+    "pages/AdminDashboard",
+    "pages/AdminBookManage",
+    "pages/AdminBorrowManage",
+    "pages/AdminUserManage",
+    "pages/AdminAnalytics",
+    "pages/AdminBatchImport",
+    "pages/SecurityQuestions",
+    "pages/ForgotPassword"
+  ]
+}

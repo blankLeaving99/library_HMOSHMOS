@@ -1,0 +1,5 @@
+{
+  "network-security-config": {
+    "cleartext-traffic-permitted": true
+  }
+}

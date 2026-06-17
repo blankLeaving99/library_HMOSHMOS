@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "在线图书馆管理系统"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "在线图书馆管理系统"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "图书馆"
+    }
+  ]
+}
